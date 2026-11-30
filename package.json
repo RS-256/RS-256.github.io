@@ -16,8 +16,8 @@
     "@astrojs/markdown-remark": "^7.3.10",
     "@fontsource-variable/m-plus-2": "^5.3.1",
     "@fontsource/m-plus-rounded-1c": "^5.3.0",
-    "@iconify-json/lucide": "^1.2.157",
-    "@iconify-json/simple-icons": "^1.2.103",
+    "@iconify-json/lucide": "^1.2.160",
+    "@iconify-json/simple-icons": "^1.2.104",
     "@tailwindcss/typography": "^0.5.16",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
@@ -29,6 +29,6 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8"
+    "@biomejs/biome": "^2.6.9"
   }
 }
